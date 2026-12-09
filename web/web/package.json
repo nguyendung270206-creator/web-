@@ -1,0 +1,18 @@
+{
+  "name": "may-beauty",
+  "version": "1.0.0",
+  "private": true,
+  "description": "May Beauty storefront with Node.js, Express and SQL Server 2022",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node --watch server/start.js",
+    "start": "node server/start.js",
+    "db:setup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup-sql.ps1",
+    "seed:demo": "node scripts/seed-demo.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mssql": "^11.0.1"
+  }
+}

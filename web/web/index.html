@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ad456d">
+  <meta name="description" content="Mây Beauty — một chút chăm sóc, một ngày rạng rỡ. Khám phá mỹ phẩm và những món quà nhỏ dành riêng cho bạn.">
+  <title>Mây Beauty — Một chút xinh, một chút yêu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#products">Đến danh sách sản phẩm</a>
+  <div class="announcement">the little beauty club <span>✿</span> Một chút chăm sóc. Thật nhiều yêu thương.</div>
+  <header>
+    <div class="header-main wrap">
+      <a href="#" class="logo" aria-label="Mây Beauty trang chủ">mây<span>beauty club</span><i aria-hidden="true">✿</i></a>
+      <form id="search-form" class="search"><input id="search" type="search" aria-label="Tìm kiếm sản phẩm" placeholder="Hôm nay bạn muốn tìm gì?" maxlength="200"><button aria-label="Tìm kiếm"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#search"></use></svg></button></form>
+      <div class="header-actions">
+        <button id="account-btn" class="header-button account-pill"><span class="user-avatar" aria-hidden="true"><svg class="icon" focusable="false"><use href="/assets/icons.svg#user"></use></svg></span><span class="account-label">Tài khoản</span></button>
+        <button id="header-orders" class="header-button">Đơn hàng</button>
+        <button id="admin-btn" class="header-button" hidden>Quản trị</button>
+        <button id="cart-btn" class="cart-btn" aria-label="Mở giỏ hàng"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span>Giỏ nhỏ</span><b id="cart-count">0</b></button>
+      </div>
+    </div>
+    <nav class="wrap" aria-label="Danh mục chính">
+      <a href="#">Trang chủ</a><a href="#products" data-nav="all">Tất cả sản phẩm</a><a href="#products" data-nav="skin">Chăm sóc da</a><a href="#products" data-nav="makeup">Trang điểm</a><a href="#products" data-nav="sun">Chống nắng</a><a href="#products" data-nav="body">Tóc & cơ thể</a><a href="#products" data-nav="combo">Combo & quà tặng ♡</a>
+    </nav>
+  </header>
+  <div id="app-status" class="wrap app-status" aria-live="polite">Đang tải cửa hàng…</div>
+  <main id="storefront" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><span class="hero-kicker">✿ CHÀO BẠN, MÂY ĐÂY!</span><h1 id="hero-title">Hôm nay,<br> mình <em>xinh</em><br>một chút.</h1><p>Một thỏi son hợp ý. Một làn da được yêu chiều.<br>Những niềm vui nhỏ, dành riêng cho bạn.</p><a class="primary" href="#products">Tìm món xinh của mình <span><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-up-right"></use></svg></span></a><a class="hero-secondary" href="#rewards">Mây có quà cho bạn ♡</a></div>
+      <div class="hero-visual"><span class="hero-doodle" aria-hidden="true">✿</span><span class="hero-heart" aria-hidden="true">♡</span><div class="hero-orbit"><span>YOUR DAILY DOSE OF HAPPY</span></div><div id="hero-products" class="hero-products"></div><div class="hero-sticker">a little<br><em>self-love</em><span>goes a long way ♡</span></div><div class="hero-caption"><span>01 / THE EVERYDAY EDIT</span><b>Chăm chút mình, theo cách riêng.</b></div></div>
+    </section>
+    <div class="beauty-ribbon" aria-hidden="true"><span>good skin days</span> ✿ <span>little happy things</span> ✿ <span>made for you</span> ✿ <span>good skin days</span></div>
+    <section class="categories" aria-labelledby="category-title"><div class="section-heading"><div><div class="eyebrow">CHỌN THEO TÂM TRẠNG, CHỌN THEO NHU CẦU</div><h2 id="category-title">Ghé một góc <em>mình yêu.</em></h2></div><a href="#products" id="all-link">Dạo hết một vòng <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-up-right"></use></svg></a></div><div id="categories" class="category-grid"></div></section>
+    <section id="products" class="products-section" aria-labelledby="products-title">
+      <div class="section-heading"><div><div class="eyebrow">THE BEAUTY SHELF</div><h2 id="products-title">Kệ nhỏ, nhiều <em>món xinh.</em></h2></div><span class="shelf-note">Chọn một chút yêu thương <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-down-right"></use></svg></span></div>
+      <div class="collection-tabs" aria-label="Bộ sưu tập"><button data-collection="all" class="active">Tất cả</button><button data-collection="featured">Mây gợi ý</button><button data-collection="new">Mới đến</button><button data-collection="best">Bán chạy</button><button data-collection="sale">Giá yêu thương</button><button data-collection="favorites">Yêu thích ♡</button></div>
+      <div class="catalog-toolbar"><div id="filters" class="filters"></div><label class="sort-label">Sắp xếp<select id="sort"><option value="popular">Mặc định</option><option value="best">Bán chạy</option><option value="new">Mới nhất</option><option value="low">Giá thấp đến cao</option><option value="high">Giá cao đến thấp</option><option value="name">Tên A – Z</option></select></label></div>
+      <div class="advanced-filters"><label>Thương hiệu<select id="brand-filter"><option value="">Mọi thương hiệu</option></select></label><label>Loại da<select id="skin-filter"><option value="">Mọi loại da</option></select></label><label>Giá từ (đ)<input id="min-price" type="number" min="0" step="1000" placeholder="0"></label><label>Giá đến (đ)<input id="max-price" type="number" min="0" step="1000" placeholder="Không giới hạn"></label></div>
+      <p id="results" class="results" aria-live="polite"></p><div id="product-grid" class="product-grid"></div><button id="load-more" class="load-more" hidden>Thêm một chút xinh ↓</button>
+    </section>
+    <section id="rewards" class="rewards-section" aria-label="Ưu đãi của Mây"><article class="reward birthday"><span class="reward-icon">✿</span><div><div class="eyebrow">THÁNG CỦA RIÊNG BẠN</div><h2>Happy you day!</h2><p id="birthday-copy"></p><span class="coupon-label">Mã: SINHNHAT</span><small>Một lần mỗi năm, theo ngày sinh trong hồ sơ.</small></div></article><article class="reward gift"><span class="reward-icon">♡</span><div><div class="eyebrow">MỘT MÓN QUÀ NHO NHỎ</div><h2>Có Mây, có quà.</h2><p id="gift-copy"></p><a href="#products">Mở giỏ niềm vui <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-up-right"></use></svg></a></div></article></section>
+    <div id="promotion-list" class="promotion-list"></div><div id="campaigns" class="campaigns"></div>
+    <section id="news-section" hidden><div class="section-heading"><div><div class="eyebrow">CHUYỆN NHỎ NHÀ MÂY</div><h2>Cùng chăm sóc bản thân</h2></div></div><div id="articles" class="article-grid"></div></section>
+    <section class="care-section"><span>♡</span><div><h2>Mỗi làn da, một câu chuyện riêng.</h2><p>Cần tìm một món phù hợp hay hỏi về đơn hàng? Mây ở đây để lắng nghe bạn.</p></div><button id="help-btn" class="secondary">Nhắn cho Mây <svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-up-right"></use></svg></button></section>
+  </main>
+  <section id="admin-panel" class="wrap admin-panel" hidden aria-label="Quản trị cửa hàng"><div class="admin-heading"><div><span class="eyebrow">MÂY BEAUTY · QUẢN LÝ CỬA HÀNG</span><h1 id="admin-title">Tổng quan</h1></div><button id="back-store" class="secondary"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-left"></use></svg> Về cửa hàng</button></div><div class="admin-layout"><nav id="admin-nav" aria-label="Chức năng quản trị"></nav><div id="admin-body" aria-live="polite"></div></div></section>
+  <footer><div class="wrap footer-inner"><div><a href="#" class="logo">mây<span>BEAUTY</span></a><p>Một chút yêu chiều dành riêng cho bạn.</p></div><div><b>Ghé góc nhỏ của Mây</b><a href="#products" data-nav="all">Tất cả sản phẩm</a><a href="#products" data-nav="combo">Combo & quà tặng</a><button id="care-btn">Góc chăm sóc</button></div><div><b>Mây đồng hành</b><button id="policy-btn">Giao hàng & đổi trả</button><button id="orders-btn">Đơn hàng của tôi</button><button id="contact-btn">Liên hệ & hỗ trợ</button></div><div><b>Made with a little love ♡</b><p>Chăm sóc mình từ những điều nhỏ.<br>Danh mục khởi tạo sử dụng sản phẩm minh họa.</p></div></div><div class="wrap footer-bottom">© 2026 Mây Beauty <span>Đẹp theo cách của bạn.</span></div></footer>
+  <dialog id="modal" aria-label="Thông tin và thao tác"><button class="close-modal" aria-label="Đóng"><svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#close"></use></svg></button><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

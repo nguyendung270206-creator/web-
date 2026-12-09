@@ -1,0 +1,84 @@
+/* Forms, dialogs and customer workflows. */
+dialog { width: min(850px, 94vw); border-radius: 24px; padding: 0; max-height: 90dvh; overflow: hidden; }
+#modal-content { max-height: calc(90dvh - 2px); overflow-y: auto; overscroll-behavior: contain; padding: 38px; scrollbar-gutter: stable; }
+#modal-content::-webkit-scrollbar { width: 5px; }
+dialog.wide { width: min(1100px, 96vw); }
+dialog p { overflow-wrap: anywhere; }
+.close-modal { width: 38px; height: 38px; line-height: 1; border-radius: 50%; background: var(--surface-soft); }
+.close-modal { display: grid; place-items: center; }
+.close-modal .icon { width: 18px; height: 18px; }
+.quantity button { display: grid; place-items: center; }
+.success-icon .icon { width: 48px; height: 48px; }
+.checkout-form { gap: 18px; }
+.checkout-form input, .checkout-form textarea, .checkout-form select { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 9px; padding: 12px; font-size: 14px; background: white; }
+.checkout-form input[type="color"] { height: 44px; padding: 5px; }
+.checkout-form textarea { resize: vertical; }
+.checkout-form label { display: grid; gap: 8px; font-size: 12px; min-width: 0; }
+.form-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form-columns > * { min-width: 0; }
+.form-error { color: #a1274b; font-size: 13px; margin: 0; }
+.form-error:empty { display: none; }
+.checkout-form .checkbox, .checkbox, .checkout-form .radio-option { display: flex; flex-direction: row; align-items: center; gap: 10px; font-size: 12px; }
+.checkbox input[type="checkbox"], .radio-option input[type="radio"] { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--accent); }
+fieldset { border: 1px solid var(--line); border-radius: 12px; padding: 18px; min-width: 0; }
+legend { padding: 0 8px; font-size: 13px; }
+.radio-option + .radio-option { margin-top: 14px; }
+.qr-box { display: grid; grid-template-columns: 168px 1fr; gap: 18px; align-items: center; margin-top: 14px; padding: 16px; border: 1px dashed #d89ab3; border-radius: 14px; background: #fff9fc; }
+.qr-box.is-paid { border-style: solid; border-color: #725484; background: #f8f3fc; }
+.qr-code-wrap { display: grid; place-items: center; padding: 10px; background: white; border: 1px solid var(--line); border-radius: 12px; }
+.qr-code-wrap img { width: 144px; height: 144px; display: block; }
+.qr-info { display: grid; gap: 8px; font-size: 12px; }
+.qr-info h4 { margin: 0; font-size: 14px; color: var(--accent); }
+.qr-info p { margin: 0; line-height: 1.6; }
+.qr-status { display: inline-flex; align-items: center; gap: 6px; width: fit-content; padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; background: #f6eedb; color: #866427; }
+.qr-box.is-paid .qr-status { background: #e7f6ec; color: #256d3b; }
+.qr-simulate-btn { width: fit-content; margin-top: 4px; }
+@media (max-width: 600px) { .qr-box { grid-template-columns: 1fr; justify-items: center; text-align: center; } .qr-status, .qr-simulate-btn { margin-inline: auto; } }
+.auth-intro p { color: var(--muted); font-size: 13px; }
+.standalone { display: block; margin: 18px 0 0; padding: 8px 0; }
+.notice { background: var(--surface-soft); border-radius: 10px; padding: 12px 14px; font-size: 12px; white-space: pre-line; }
+.muted { color: var(--muted); font-size: 12px; }
+.full { width: 100%; margin-top: 20px; }
+.quantity { margin: 16px 0; }
+.quantity button { width: 36px; height: 36px; background: var(--surface-soft); }
+.quantity span { line-height: 36px; }
+.detail p { font-size: 13px; white-space: pre-line; }
+.detail .stock { font-size: 12px; }
+.thumbnails { display: flex; gap: 8px; overflow-x: auto; margin-top: 12px; }
+.thumbnails button { padding: 0; background: #fff2f6; border: 1px solid var(--line); border-radius: 8px; }
+.thumbnails img { width: 60px; height: 60px; object-fit: contain; }
+.reviews-section { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 18px; }
+summary { cursor: pointer; padding: 12px 0; font-size: 12px; color: var(--accent); }
+.cart-item h3 { font-size: 13px; }
+.remove { color: #87536d; padding: 10px; }
+.coupon-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 24px; }
+.coupon-form label { display: grid; gap: 8px; flex: 1; font-size: 12px; }
+.coupon-form input { border: 1px solid var(--line); border-radius: 8px; padding: 12px; width: 100%; min-width: 130px; }
+.coupon-form .form-error { flex-basis: 100%; }
+#remove-coupon { border: 0; background: transparent; color: var(--accent); padding: 12px; }
+.gift-note { padding: 16px; background: #fff0e5; color: #8b5f4a; border-radius: 10px; margin-top: 18px; font-size: 12px; }
+.totals { width: 100%; max-width: 380px; }
+.discount { color: var(--accent); }
+.order-card { padding: 22px 0; }
+.order-card .section-heading { margin-bottom: 6px; }
+.order-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.order small { display: block; color: var(--muted); }
+.order .secondary { margin: 10px 8px 0 0; }
+.status { display: inline-block; border-radius: 6px; padding: 4px 8px; margin: 2px; font-size: 11px; white-space: nowrap; background: var(--surface-soft); color: var(--accent); }
+.status-delivered, .status-paid, .status-approved, .status-completed, .status-answered { color: #725484; background: #f1e8f7; }
+.status-cancelled, .status-rejected, .status-returned, .status-refund_pending { color: #964965; background: #f7e8ed; }
+.status-pending, .status-unpaid { color: #866427; background: #f6eedb; }
+.timeline { padding-left: 22px; border-left: 1px solid var(--line); list-style: none; }
+.timeline li { margin: 12px 0; }
+.timeline small { display: inline; }
+.danger-link { color: #9d3857; background: none; border: 0; padding: 10px; text-align: left; font-size: 12px; }
+#toast { border-radius: 14px; bottom: 24px; padding: 15px 22px; background: #74405b; line-height: 1.6; }
+@media (max-width: 760px) {
+  #modal-content { padding: 40px 20px 24px; }
+  .form-columns { grid-template-columns: 1fr; gap: 16px; }
+  .checkout-form input, .checkout-form textarea, .checkout-form select { font-size: 16px; }
+  .detail-art { height: 250px; }
+  .cart-item h3 { font-size: 11px; }
+  .cart-item img { width: 55px; }
+  .totals .total { font-size: 16px; }
+}
